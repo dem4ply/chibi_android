@@ -21,7 +21,9 @@ setup(
         'Programming Language :: Python :: 3.7',
         'Programming Language :: Python :: 3.8',
     ],
-    description="this package add chibi command adb and some shortcuts",
+    description=(
+        "package for add chibi command adb and some shortcuts for "
+        "control android" ),
     entry_points={
         'console_scripts': [
             'chibi_android=chibi_android.cli:main',

@@ -13,7 +13,7 @@ chibi_android
 
 
 
-this package add chibi command adb and some shortcuts
+package for add chibi command adb and some shortcuts for control android
 
 
 * Free software: WTFPL
